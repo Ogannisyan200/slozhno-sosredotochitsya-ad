@@ -1,4 +1,4 @@
-https://github.com/Ogannisyan200/slozhno-sosredotochitsya
+https://github.com/Ogannisyan200/slozhno-sosredotochitsya-ad
 # Яндекс Практикум, проектная работа "Сложно сосредоточиться"
 
 ## Оглавление
